@@ -33,14 +33,11 @@ Subscribe if you want to follow me on my journey and learn along with me :)
 git clone https://github.com/dzumq/ultimate-ip-locator.git
 cd ultimate-ip-locator
 pip install -r requirements.txt
+```
 
 ## Usage
 
-Run the script from the terminal:
-```
-##Usage
-
-**Simply run this command**
+**Run the script from the terminal**:
 
 ```bash
 python3 ultimate_ip_locator.py
